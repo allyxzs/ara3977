@@ -1,0 +1,10 @@
+name: ara3977
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Household Money Coach — hands-on coach for shared household bills with weekly challenges and progress tracking (ARA 3977, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3977:
+    main: src/main.cr
